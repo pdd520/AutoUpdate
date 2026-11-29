@@ -107,11 +107,11 @@ proxy-groups:
   type: select
   proxies: *id004
 proxies:
-- {name: 🇹🇼 台湾高速节点 - 新云游, server: 103.137.63.77, port: 443, type: trojan, password: ec4b64c3-7f7f-4644-a6c2-be059fba7d04, sni: node1.yuntongclouds.com, skip-cert-verify: true, udp: true}
-- {name: 🇹🇼 台湾高速节点2 - 新云游, server: 118.232.199.29, port: 443, type: trojan, password: ec4b64c3-7f7f-4644-a6c2-be059fba7d04, sni: node2.yuntongclouds.com, skip-cert-verify: true, udp: true}
-- {name: 🇹🇼 台湾高速节点3 - 新云游, server: 118.232.199.14, port: 443, type: trojan, password: ec4b64c3-7f7f-4644-a6c2-be059fba7d04, sni: node3.yuntongclouds.com, skip-cert-verify: true, udp: true}
-- {name: 🇺🇸 美国高速节点1 - 新云游, server: 144.34.178.66, port: 1443, type: trojan, password: ec4b64c3-7f7f-4644-a6c2-be059fba7d04, sni: node4.yuntongclouds.com, skip-cert-verify: true, udp: true}
-- {name: 🇨🇳 中国联通节点1 - 新云游, server: 115.231.220.33, port: 5443, type: trojan, password: ec4b64c3-7f7f-4644-a6c2-be059fba7d04, sni: nodecn1.jiayinetwork.es, skip-cert-verify: true, udp: true}
+- {name: 🇹🇼 台湾高速节点 - 新云游, server: 103.137.63.77, port: 443, type: trojan, password: d54b85b9-f9a3-490c-9c85-ff84a493a92a, sni: node1.yuntongclouds.com, skip-cert-verify: true, udp: true}
+- {name: 🇹🇼 台湾高速节点2 - 新云游, server: 118.232.199.29, port: 443, type: trojan, password: d54b85b9-f9a3-490c-9c85-ff84a493a92a, sni: node2.yuntongclouds.com, skip-cert-verify: true, udp: true}
+- {name: 🇹🇼 台湾高速节点3 - 新云游, server: 118.232.199.14, port: 443, type: trojan, password: d54b85b9-f9a3-490c-9c85-ff84a493a92a, sni: node3.yuntongclouds.com, skip-cert-verify: true, udp: true}
+- {name: 🇺🇸 美国高速节点1 - 新云游, server: 144.34.178.66, port: 1443, type: trojan, password: d54b85b9-f9a3-490c-9c85-ff84a493a92a, sni: node4.yuntongclouds.com, skip-cert-verify: true, udp: true}
+- {name: 🇨🇳 中国联通节点1 - 新云游, server: 115.231.220.33, port: 5443, type: trojan, password: d54b85b9-f9a3-490c-9c85-ff84a493a92a, sni: nodecn1.jiayinetwork.es, skip-cert-verify: true, udp: true}
 rules:
 - DOMAIN-SUFFIX,acl4.ssr,DIRECT
 - DOMAIN-SUFFIX,ip6-localhost,DIRECT
@@ -2034,6 +2034,7 @@ rules:
 - DOMAIN-SUFFIX,agro.hk,✈️ ‍起飞
 - DOMAIN-SUFFIX,ai.dev,✈️ ‍起飞
 - DOMAIN-SUFFIX,ai.studio,✈️ ‍起飞
+- DOMAIN-SUFFIX,aicu.cc,✈️ ‍起飞
 - DOMAIN-SUFFIX,aidc.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,aihub.top,✈️ ‍起飞
 - DOMAIN-SUFFIX,aiosearch.com,✈️ ‍起飞
@@ -2790,6 +2791,7 @@ rules:
 - DOMAIN-SUFFIX,daliulian.org,✈️ ‍起飞
 - DOMAIN-SUFFIX,danbooru.donmai.us,✈️ ‍起飞
 - DOMAIN-SUFFIX,danke4china.net,✈️ ‍起飞
+- DOMAIN-SUFFIX,danmakus.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,darmau.co,✈️ ‍起飞
 - DOMAIN-SUFFIX,darpa.mil,✈️ ‍起飞
 - DOMAIN-SUFFIX,darrenliuwei.com,✈️ ‍起飞
@@ -5247,6 +5249,7 @@ rules:
 - DOMAIN-SUFFIX,southnews.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,southpark.cc.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,sowers.org.hk,✈️ ‍起飞
+- DOMAIN-SUFFIX,spacedesk.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,spaceforce.mil,✈️ ‍起飞
 - DOMAIN-SUFFIX,spaces.hightail.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,spacex.com,✈️ ‍起飞
