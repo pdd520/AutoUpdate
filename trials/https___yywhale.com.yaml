@@ -107,11 +107,11 @@ proxy-groups:
   type: select
   proxies: *id004
 proxies:
-- {name: 🇹🇼 台湾高速节点 - 新云游, server: 103.137.63.77, port: 443, type: trojan, password: 3ff3fd13-5749-4b71-bf03-1bedde357e76, sni: node1.yuntongclouds.com, skip-cert-verify: true, udp: true}
-- {name: 🇹🇼 台湾高速节点2 - 新云游, server: 118.232.199.29, port: 443, type: trojan, password: 3ff3fd13-5749-4b71-bf03-1bedde357e76, sni: node2.yuntongclouds.com, skip-cert-verify: true, udp: true}
-- {name: 🇹🇼 台湾高速节点3 - 新云游, server: 118.232.199.14, port: 443, type: trojan, password: 3ff3fd13-5749-4b71-bf03-1bedde357e76, sni: node3.yuntongclouds.com, skip-cert-verify: true, udp: true}
-- {name: 🇺🇸 美国高速节点1 - 新云游, server: 144.34.178.66, port: 1443, type: trojan, password: 3ff3fd13-5749-4b71-bf03-1bedde357e76, sni: node4.yuntongclouds.com, skip-cert-verify: true, udp: true}
-- {name: 🇨🇳 中国联通节点1 - 新云游, server: 115.231.220.33, port: 5443, type: trojan, password: 3ff3fd13-5749-4b71-bf03-1bedde357e76, sni: nodecn1.jiayinetwork.es, skip-cert-verify: true, udp: true}
+- {name: 🇹🇼 台湾高速节点 - 新云游, server: 103.137.63.77, port: 443, type: trojan, password: bdc565c4-800d-4aac-b871-31657dd52033, sni: node1.yuntongclouds.com, skip-cert-verify: true, udp: true}
+- {name: 🇹🇼 台湾高速节点2 - 新云游, server: 118.232.199.29, port: 443, type: trojan, password: bdc565c4-800d-4aac-b871-31657dd52033, sni: node2.yuntongclouds.com, skip-cert-verify: true, udp: true}
+- {name: 🇹🇼 台湾高速节点3 - 新云游, server: 118.232.199.14, port: 443, type: trojan, password: bdc565c4-800d-4aac-b871-31657dd52033, sni: node3.yuntongclouds.com, skip-cert-verify: true, udp: true}
+- {name: 🇺🇸 美国高速节点1 - 新云游, server: 144.34.178.66, port: 1443, type: trojan, password: bdc565c4-800d-4aac-b871-31657dd52033, sni: node4.yuntongclouds.com, skip-cert-verify: true, udp: true}
+- {name: 🇨🇳 中国联通节点1 - 新云游, server: 115.231.220.33, port: 5443, type: trojan, password: bdc565c4-800d-4aac-b871-31657dd52033, sni: nodecn1.jiayinetwork.es, skip-cert-verify: true, udp: true}
 rules:
 - DOMAIN-SUFFIX,acl4.ssr,DIRECT
 - DOMAIN-SUFFIX,ip6-localhost,DIRECT
@@ -4917,6 +4917,7 @@ rules:
 - DOMAIN-SUFFIX,pximg.net,✈️ ‍起飞
 - DOMAIN-SUFFIX,python.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,qbittorrent.org,✈️ ‍起飞
+- DOMAIN-SUFFIX,qgcmz.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,qgirl.com.tw,✈️ ‍起飞
 - DOMAIN-SUFFIX,qi-gong.me,✈️ ‍起飞
 - DOMAIN-SUFFIX,qianbai.tw,✈️ ‍起飞
@@ -5920,6 +5921,7 @@ rules:
 - DOMAIN-SUFFIX,w-pool.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,w3s.link,✈️ ‍起飞
 - DOMAIN-SUFFIX,waffle1999.com,✈️ ‍起飞
+- DOMAIN-SUFFIX,waifulabs.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,wainao.me,✈️ ‍起飞
 - DOMAIN-SUFFIX,walletconnect.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,walletconnect.org,✈️ ‍起飞
@@ -6136,6 +6138,7 @@ rules:
 - DOMAIN-SUFFIX,xn--noss43i.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,xn--oiq.cc,✈️ ‍起飞
 - DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,✈️ ‍起飞
+- DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,xn--u2u927b.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,xn--vuqv2cf7wzyig79c.com,✈️ ‍起飞
 - DOMAIN-SUFFIX,xnpool.com,✈️ ‍起飞
