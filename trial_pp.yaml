@@ -14,11 +14,9 @@ proxy-groups:
   - 🇹🇼 ‍台湾
   - 🇨🇳 ‍中国
   - 🇺🇸 ‍美国
-  - 🎏 ‍其他
   - 👆🏻🇹🇼 ‍台湾
   - 👆🏻🇨🇳 ‍中国
   - 👆🏻🇺🇸 ‍美国
-  - 👆🏻🎏 ‍其他
   - DIRECT
   - REJECT
 - name: ⚡ ‍低延迟
@@ -27,7 +25,6 @@ proxy-groups:
   use: &id001
   - TW
   - US
-  - Other
   - p_All_CN
 - name: 👆🏻 ‍指定
   type: select
@@ -59,11 +56,9 @@ proxy-groups:
   proxies:
   - 🇺🇸 ‍美国
   - 🇹🇼 ‍台湾
-  - 🎏 ‍其他
   - ✈️ ‍起飞
   - 👆🏻🇺🇸 ‍美国
   - 👆🏻🇹🇼 ‍台湾
-  - 👆🏻🎏 ‍其他
   - 👆🏻 ‍指定
   - 🛩️ ‍墙内
 - name: 🌐 ‍未知站点
@@ -88,11 +83,6 @@ proxy-groups:
   tolerance: 300
   use: &id004
   - US
-- name: 🎏 ‍其他
-  type: url-test
-  tolerance: 100
-  use: &id005
-  - Other
 - name: 👆🏻🇹🇼 ‍台湾
   type: select
   use: *id002
@@ -102,9 +92,6 @@ proxy-groups:
 - name: 👆🏻🇺🇸 ‍美国
   type: select
   use: *id004
-- name: 👆🏻🎏 ‍其他
-  type: select
-  use: *id005
 proxy-providers:
   TW:
     type: http
@@ -120,15 +107,6 @@ proxy-providers:
     url: https://raw.kgithub.com/pdd520/AutoUpdate/main/trials_providers/US.yaml
     interval: 180
     path: trials_providers/US.yaml
-    health-check:
-      enable: true
-      url: https://i.ytimg.com/generate_204
-      interval: 30
-  Other:
-    type: http
-    url: https://raw.kgithub.com/pdd520/AutoUpdate/main/trials_providers/Other.yaml
-    interval: 180
-    path: trials_providers/Other.yaml
     health-check:
       enable: true
       url: https://i.ytimg.com/generate_204
